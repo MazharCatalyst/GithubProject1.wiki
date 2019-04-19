@@ -55,13 +55,15 @@ Example path: C:\Users\Admin\source\repos   (Admin means Your system User name).
     [image12](https://photos.app.goo.gl/N9x7ZT6omo8BCNqc7)
 
 
-13.	You will see a yellow description box and Dropdown button with options “Commit All”, “Commit All and Push”, “Commit All and Sync”
-1.Commit All - Commit will simply make record of your changes that you have made on your local machine. It will not mark the change in the remote repository.
-2.Commit All and Push - Commit and Push will do the above and push it to the remote repository. This means that any changes you have made will be saved to the remote repository as well.
-3. Commit All and Sync - Commit and Sync does three things. First, it will commit. Second, it will perform a pull (grabs the updated information from the remote repo). Finally, it will push.
+13.	You will see a yellow description box and Dropdown button with options “Commit All”, “Commit All and Push”, “Commit All and Sync”.
 
-      [image13](https://photos.app.goo.gl/EWsachFF4rSCchDg8)
+  **Commit All** - Commit will simply make record of your changes that you have made on your local machine. It will not mark the change in the remote repository.
 
+  **Commit All and Push** - Commit and Push will do the above and push it to the remote repository. This means that any changes you have made will be saved to the remote repository as well.
+
+  **Commit All and Sync** - Commit and Sync does three things. First, it will commit. Second, it will perform a pull (grabs the updated information from the remote repo). Finally, it will push.
+
+      [image13](https://photos.app.goo.gl/ABxDaW1CpW8FngZd6)
 
 14.	As well as you click on Commit All and Push button you can see your update reflect on Github Repository. See image below.
  
