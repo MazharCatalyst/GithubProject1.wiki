@@ -4,19 +4,21 @@ Link - https://github.com/
 
 2.	Create new project in Visual studio
 
-       [image](https://photos.app.goo.gl/L6qESA5tMiq4GpFG9)
+       [image2](https://photos.app.goo.gl/L6qESA5tMiq4GpFG9)
   
 3.	Click on Team Explorer at Right side of Visual Studio window see image below
  
-       [image](https://photos.app.goo.gl/v6Srhd1XtUYFuSYZ9)
+       [image3](https://photos.app.goo.gl/v6Srhd1XtUYFuSYZ9)
 
 4.	Click on green Plug icon at top bar of Team Explorer. See image below
+
  
-         ![image](https://photos.app.goo.gl/M24x1e2uEoHLaiCM9)
+         [image4](https://photos.app.goo.gl/M24x1e2uEoHLaiCM9)
 
 5.	Click on Sign In link and insert credentials used while making account on Github. See image below
- 
 
+ 
+        [image5](https://photos.app.goo.gl/C3h5GQ5m61CXkEvi9)
 
 
 6.	After Sign In there are two listing will be displayed . Above one is Github repository and below one is Local repository. Local repository created at System Users ‘repo’ folder.
