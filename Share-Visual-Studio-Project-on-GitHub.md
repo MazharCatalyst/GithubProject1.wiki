@@ -52,6 +52,7 @@ Example path: C:\Users\Admin\source\repos   (Admin means Your system User name).
 
 12.	Now I am going to make some change in my WebForm1.aspx file at my Visual Studio IDE. Once you make some change on your page then Click on “Team Explorer” Tab and click “down arrow” and click on “Changes”. See image below
  
+    [image12](https://photos.app.goo.gl/N9x7ZT6omo8BCNqc7)
 
 
 13.	You will see a yellow description box and Dropdown button with options “Commit All”, “Commit All and Push”, “Commit All and Sync”
@@ -59,14 +60,17 @@ Example path: C:\Users\Admin\source\repos   (Admin means Your system User name).
 2.Commit All and Push - Commit and Push will do the above and push it to the remote repository. This means that any changes you have made will be saved to the remote repository as well.
 3. Commit All and Sync - Commit and Sync does three things. First, it will commit. Second, it will perform a pull (grabs the updated information from the remote repo). Finally, it will push.
 
- 
+      [image13](https://photos.app.goo.gl/EWsachFF4rSCchDg8)
+
 
 14.	As well as you click on Commit All and Push button you can see your update reflect on Github Repository. See image below.
  
+       [image14](https://photos.app.goo.gl/m1iGntH59EkDXUfp9)
 
 15.	You can Make unlimited Private repository on GitHub. 
 16.	For each Private Repository you can add only 3 collaborator. For more than 3 you need to purchase license.
 17.	You collaborator can Download Project by given link or Access directly via link on Visual Studio IDE. See image below
- 
+        
+     [image17](https://photos.app.goo.gl/VJZ2yC8d62shXs4x5)
 
 
