@@ -3,11 +3,12 @@ Steps To integrate Visual Studio Project on GitHub
 Link - https://github.com/
 
 2.	Create new project in Visual studio
+
+       [image](https://photos.app.goo.gl/L6qESA5tMiq4GpFG9)
   
-        ![Visual studio project on GitHub image 1](https://photos.app.goo.gl/L6qESA5tMiq4GpFG9)
-  
-3.	Click on Team Explorer at Right side of Visual Studio window see image below.
+3.	Click on Team Explorer at Right side of Visual Studio window see image below
  
+       [image](https://photos.app.goo.gl/v6Srhd1XtUYFuSYZ9)
 
 4.	Click on green Plug icon at top bar of Team Explorer. See image below
  
