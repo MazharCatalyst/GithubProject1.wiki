@@ -28,22 +28,26 @@ Example path: C:\Users\Admin\source\repos   (Admin means Your system User name).
 
 7.	To add your local project to Github repository you have to click down arrow and select ‘sync’. See image below.
  
-
+     [image7](https://photos.app.goo.gl/gYQMuW9nEpCFki4C7)
 
 
 8.	Right there one window will open and  there are options to push your project to Azure, Github, Remote Repository. While we are logged In Github We have to just click the button says “Publish to GitHub”.
  
+      [image8](https://photos.app.goo.gl/CXzK7e9sbkEpjqZk8)
 
 
-9.	When you click on Publish to GitHub button given above imgage.  New items will display same as given below image. There you have to insert Repository Name and description. There is one more option to make your repository private. To make your repository private Check the box and click Publish button. See image below 
+9.	When you click on Publish to GitHub button given above imgage.  New items will display same as given below image. There you have to insert Repository Name and description. There is one more option to make your repository private. To make your repository private Check the box and click Publish button. See image below.
+
+    [image9](https://photos.app.goo.gl/sTtJmGMLgtfgmh5L7)
 
 10.	Once you’re done with Publish you can see your repository on GitHub website. See image below
 
- 
+    [image10](https://photos.app.goo.gl/QhtzKP29Nz7N1aex5)
 
 
 11.	Now you can see all the pages of your project on GitHub Repository. Here I added an image of one page called WebForm1.aspx. It is original without change.
  
+      [image11](https://photos.app.goo.gl/fAW3Xwyyy5xmDqHU6)
 
 
 12.	Now I am going to make some change in my WebForm1.aspx file at my Visual Studio IDE. Once you make some change on your page then Click on “Team Explorer” Tab and click “down arrow” and click on “Changes”. See image below
