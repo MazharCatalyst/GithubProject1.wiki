@@ -12,7 +12,7 @@ Link - https://github.com/
 
 4.	Click on green Plug icon at top bar of Team Explorer. See image below
  
-
+         ![image](https://photos.app.goo.gl/M24x1e2uEoHLaiCM9)
 
 5.	Click on Sign In link and insert credentials used while making account on Github. See image below
  
