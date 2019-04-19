@@ -13,18 +13,18 @@ Link - https://github.com/
 4.	Click on green Plug icon at top bar of Team Explorer. See image below
 
  
-         [image4](https://photos.app.goo.gl/M24x1e2uEoHLaiCM9)
+      [image4](https://photos.app.goo.gl/M24x1e2uEoHLaiCM9)
 
 5.	Click on Sign In link and insert credentials used while making account on Github. See image below
 
  
-        [image5](https://photos.app.goo.gl/C3h5GQ5m61CXkEvi9)
+      [image5](https://photos.app.goo.gl/C3h5GQ5m61CXkEvi9)
 
 
 6.	After Sign In there are two listing will be displayed . Above one is Github repository and below one is Local repository. Local repository created at System Users ‘repo’ folder.
 Example path: C:\Users\Admin\source\repos   (Admin means Your system User name). see image for better understanding.
  
-
+     ![image6](https://photos.app.goo.gl/WrcLLjXe5RHsyXEL7)
 
 7.	To add your local project to Github repository you have to click down arrow and select ‘sync’. See image below.
  
